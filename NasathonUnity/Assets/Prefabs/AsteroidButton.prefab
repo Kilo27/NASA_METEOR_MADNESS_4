@@ -143,7 +143,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3196727484024930556}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a37e4583668c61545b7bec1619843b3e, type: 3}
+  m_Script: {fileID: 11500000, guid: 4eab9874d5487b54490b8d87e82ae3ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AsteroidListButton
   nameText: {fileID: 8739098522992282831}
@@ -185,8 +185,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0.000045776367, y: -14.929001}
+  m_SizeDelta: {x: 0, y: -29.8576}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7372002316150791587
 CanvasRenderer:
@@ -281,7 +281,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: -27.53183}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
